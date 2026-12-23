@@ -24,7 +24,7 @@
       "description": "Leet client (Fabric 1.21.8)",
       "download_url": "clients/jars/Leet.jar",
       "sha256": "",
-      "jar": "LeetClient.jar",
+      "jar": "Leet.jar",
       "deps": [
         "clients/deps/jars/fabric-api-1.21.8.jar",
         "clients/deps/jars/satin-3.0.0-alpha.1.jar",
