@@ -15,6 +15,22 @@
         "clients/deps/jars/satin-3.0.0-alpha.1.jar"
       ],
       "recommended_ram_mb": 8192
+    },
+    {
+      "id": "leet-client",
+      "name": "Leet Client",
+      "version": "1.0",
+      "mc_version": "1.21.8",
+      "description": "Leet client (Fabric 1.21.8)",
+      "download_url": "clients/jars/LeetClient.jar",
+      "sha256": "",
+      "jar": "LeetClient.jar",
+      "deps": [
+        "clients/deps/jars/fabric-api-1.21.8.jar",
+        "clients/deps/jars/satin-3.0.0-alpha.1.jar",
+        "clients/deps/jars/fabric-api-0.119.4+1.21.4.jar"
+      ],
+      "recommended_ram_mb": 8192
     }
   ]
 }
