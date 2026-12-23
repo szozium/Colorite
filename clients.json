@@ -14,7 +14,7 @@
         "clients/deps/jars/sodium-fabric-0.6.13+mc1.21.4.jar",
         "clients/deps/jars/satin-3.0.0-alpha.1.jar"
       ],
-      "recommended_ram_mb": 4096
+      "recommended_ram_mb": 8192
     }
   ]
 }
